@@ -56,25 +56,23 @@ const latestResults = {
     "middayDrawDateTime": "Saturday, November 28, 2026, 12:29 PM ET",
     "eveningDrawDateTime": "Saturday, November 28, 2026, 6:59 PM ET",
     "middayWinningNumbers": "2 - 1 - 2 - 7 - 6",
-    "eveningWinningNumbers": "2 - 1 - 2 - 7 - 6",
-    "winningNumbers": "Midday: 2 - 1 - 2 - 7 - 6 | Evening: 2 - 1 - 2 - 7 - 6",
+    "eveningWinningNumbers": "8 - 2 - 0 - 8 - 9",
+    "winningNumbers": "Midday: 2 - 1 - 2 - 7 - 6 | Evening: 8 - 2 - 0 - 8 - 9",
     "drawType": "Midday draw: 12:29 PM ET; Evening draw: 6:59 PM ET",
     "lastUpdated": "November 28, 2026",
     "meta": {
       "source": "Multi-source validation",
       "middaySourceNames": [
-        "WSB-TV",
-        "Lottery.net"
+        "WSB-TV"
       ],
       "middaySourceUrls": [
-        "https://www.wsbtv.com/lottery/",
-        "https://www.lottery.net/georgia/five-midday/numbers"
+        "https://www.wsbtv.com/lottery/"
       ],
       "eveningSourceNames": [
-        "Lottery.net"
+        "WSB-TV"
       ],
       "eveningSourceUrls": [
-        "https://www.lottery.net/georgia/five-evening/numbers"
+        "https://www.wsbtv.com/lottery/"
       ],
       "middayDateKey": "2026-11-28",
       "eveningDateKey": "2026-11-28",
@@ -84,7 +82,7 @@ const latestResults = {
       "eveningDrawTime": "6:59 PM ET",
       "middayDrawDateTime": "Saturday, November 28, 2026, 12:29 PM ET",
       "eveningDrawDateTime": "Saturday, November 28, 2026, 6:59 PM ET",
-      "middayConsensusCount": 2,
+      "middayConsensusCount": 1,
       "eveningConsensusCount": 1
     }
   },
@@ -99,16 +97,14 @@ const latestResults = {
     "meta": {
       "source": "WSB-TV",
       "sourceNames": [
-        "WSB-TV",
-        "Lottery.net"
+        "WSB-TV"
       ],
       "sourceUrls": [
-        "https://www.wsbtv.com/lottery/",
-        "https://www.lottery.net/georgia/fantasy-5/numbers"
+        "https://www.wsbtv.com/lottery/"
       ],
       "drawDateKey": "2026-11-27",
-      "consensusCount": 2,
-      "candidateCount": 2
+      "consensusCount": 1,
+      "candidateCount": 1
     }
   }
 };
