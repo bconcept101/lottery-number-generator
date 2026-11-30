@@ -1,5 +1,5 @@
 window.PILOT_JACKPOTS = {
-  "updatedAt": "November 30, 2026 at 3:17 AM EST",
+  "updatedAt": "November 30, 2026 at 4:28 PM EST",
   "games": {
     "powerball": {
       "amount": "$60 Million",
@@ -14,7 +14,7 @@ window.PILOT_JACKPOTS = {
       "status": "Estimated Jackpot"
     },
     "fantasy5": {
-      "amount": "$253,000",
+      "amount": "$334,000",
       "cashValue": "Cash jackpot",
       "nextDrawing": "Monday, November 30, 2026 · 11:34 PM ET",
       "status": "Estimated Jackpot"
