@@ -1,10 +1,10 @@
 window.PILOT_JACKPOTS = {
-  "updatedAt": "November 30, 2026 at 4:28 PM EST",
+  "updatedAt": "December 1, 2026 at 5:53 AM EST",
   "games": {
     "powerball": {
-      "amount": "$60 Million",
-      "cashValue": "$25.7 Million",
-      "nextDrawing": "Monday, November 30, 2026 · 10:59 PM ET",
+      "amount": "$76 Million",
+      "cashValue": "$32.5 Million",
+      "nextDrawing": "Wednesday, December 2, 2026 · 10:59 PM ET",
       "status": "Estimated Jackpot"
     },
     "mega": {
@@ -14,9 +14,9 @@ window.PILOT_JACKPOTS = {
       "status": "Estimated Jackpot"
     },
     "fantasy5": {
-      "amount": "$334,000",
+      "amount": "$455,000",
       "cashValue": "Cash jackpot",
-      "nextDrawing": "Monday, November 30, 2026 · 11:34 PM ET",
+      "nextDrawing": "Tuesday, December 1, 2026 · 11:34 PM ET",
       "status": "Estimated Jackpot"
     },
     "pick5": {
