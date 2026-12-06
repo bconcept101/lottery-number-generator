@@ -56,8 +56,8 @@ const latestResults = {
     "middayDrawDateTime": "Saturday, December 5, 2026, 12:29 PM ET",
     "eveningDrawDateTime": "Saturday, December 5, 2026, 6:59 PM ET",
     "middayWinningNumbers": "8 - 2 - 8 - 3 - 2",
-    "eveningWinningNumbers": "8 - 2 - 8 - 3 - 2",
-    "winningNumbers": "Midday: 8 - 2 - 8 - 3 - 2 | Evening: 8 - 2 - 8 - 3 - 2",
+    "eveningWinningNumbers": "2 - 9 - 0 - 9 - 7",
+    "winningNumbers": "Midday: 8 - 2 - 8 - 3 - 2 | Evening: 2 - 9 - 0 - 9 - 7",
     "drawType": "Midday draw: 12:29 PM ET; Evening draw: 6:59 PM ET",
     "lastUpdated": "December 5, 2026",
     "meta": {
@@ -71,10 +71,10 @@ const latestResults = {
         "https://www.lottery.net/georgia/five-midday/numbers"
       ],
       "eveningSourceNames": [
-        "Lottery.net"
+        "WSB-TV"
       ],
       "eveningSourceUrls": [
-        "https://www.lottery.net/georgia/five-evening/numbers"
+        "https://www.wsbtv.com/lottery/"
       ],
       "middayDateKey": "2026-12-05",
       "eveningDateKey": "2026-12-05",
