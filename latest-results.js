@@ -2,12 +2,12 @@ const latestResults = {
   "powerball": {
     "gameName": "Powerball",
     "status": "Latest result reviewed daily",
-    "drawDate": "Monday, December 14, 2026",
-    "drawDateKey": "2026-12-14",
-    "winningNumbers": "01 - 02 - 49 - 55 - 56",
+    "drawDate": "Wednesday, December 16, 2026",
+    "drawDateKey": "2026-12-16",
+    "winningNumbers": "01 - 12 - 15 - 28 - 67",
     "extraNumberLabel": "Powerball Number",
-    "extraNumber": "11",
-    "lastUpdated": "December 16, 2026",
+    "extraNumber": "16",
+    "lastUpdated": "December 17, 2026",
     "meta": {
       "source": "WSB-TV",
       "sourceNames": [
@@ -16,7 +16,7 @@ const latestResults = {
       "sourceUrls": [
         "https://www.wsbtv.com/lottery/"
       ],
-      "drawDateKey": "2026-12-14",
+      "drawDateKey": "2026-12-16",
       "consensusCount": 1,
       "candidateCount": 1
     }
@@ -29,7 +29,7 @@ const latestResults = {
     "winningNumbers": "10 - 22 - 24 - 58 - 60",
     "extraNumberLabel": "Mega Ball Number",
     "extraNumber": "06",
-    "lastUpdated": "December 16, 2026",
+    "lastUpdated": "December 17, 2026",
     "meta": {
       "source": "WSB-TV",
       "sourceNames": [
@@ -59,7 +59,7 @@ const latestResults = {
     "eveningWinningNumbers": "2 - 4 - 6 - 5 - 7",
     "winningNumbers": "Midday: 6 - 5 - 5 - 1 - 6 | Evening: 2 - 4 - 6 - 5 - 7",
     "drawType": "Midday draw: 12:29 PM ET; Evening draw: 6:59 PM ET",
-    "lastUpdated": "December 16, 2026",
+    "lastUpdated": "December 17, 2026",
     "meta": {
       "source": "Multi-source validation",
       "middaySourceNames": [
@@ -89,11 +89,11 @@ const latestResults = {
   "fantasy5": {
     "gameName": "Fantasy 5 / Georgia Fantasy 5",
     "status": "Latest result reviewed daily",
-    "drawDate": "Tuesday, December 15, 2026",
-    "drawDateKey": "2026-12-15",
-    "winningNumbers": "08 - 11 - 13 - 27 - 38",
+    "drawDate": "Wednesday, December 16, 2026",
+    "drawDateKey": "2026-12-16",
+    "winningNumbers": "14 - 18 - 20 - 40 - 41",
     "drawType": "Night draw",
-    "lastUpdated": "December 16, 2026",
+    "lastUpdated": "December 17, 2026",
     "meta": {
       "source": "WSB-TV",
       "sourceNames": [
@@ -102,7 +102,7 @@ const latestResults = {
       "sourceUrls": [
         "https://www.wsbtv.com/lottery/"
       ],
-      "drawDateKey": "2026-12-15",
+      "drawDateKey": "2026-12-16",
       "consensusCount": 1,
       "candidateCount": 1
     }
