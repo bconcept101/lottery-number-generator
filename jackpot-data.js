@@ -1,5 +1,5 @@
 window.PILOT_JACKPOTS = {
-  "updatedAt": "December 18, 2026 at 1:52 PM EST",
+  "updatedAt": "December 18, 2026 at 6:41 PM EST",
   "games": {
     "powerball": {
       "amount": "$60 Million",
