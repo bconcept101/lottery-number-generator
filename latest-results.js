@@ -2,12 +2,12 @@ const latestResults = {
   "powerball": {
     "gameName": "Powerball",
     "status": "Latest result reviewed daily",
-    "drawDate": "Wednesday, December 16, 2026",
-    "drawDateKey": "2026-12-16",
-    "winningNumbers": "01 - 12 - 15 - 28 - 67",
+    "drawDate": "Saturday, December 19, 2026",
+    "drawDateKey": "2026-12-19",
+    "winningNumbers": "06 - 50 - 54 - 58 - 66",
     "extraNumberLabel": "Powerball Number",
-    "extraNumber": "16",
-    "lastUpdated": "December 19, 2026",
+    "extraNumber": "25",
+    "lastUpdated": "December 20, 2026",
     "meta": {
       "source": "WSB-TV",
       "sourceNames": [
@@ -16,7 +16,7 @@ const latestResults = {
       "sourceUrls": [
         "https://www.wsbtv.com/lottery/"
       ],
-      "drawDateKey": "2026-12-16",
+      "drawDateKey": "2026-12-19",
       "consensusCount": 1,
       "candidateCount": 1
     }
@@ -29,7 +29,7 @@ const latestResults = {
     "winningNumbers": "17 - 48 - 50 - 55 - 70",
     "extraNumberLabel": "Mega Ball Number",
     "extraNumber": "13",
-    "lastUpdated": "December 19, 2026",
+    "lastUpdated": "December 20, 2026",
     "meta": {
       "source": "WSB-TV",
       "sourceNames": [
@@ -56,25 +56,23 @@ const latestResults = {
     "middayDrawDateTime": "Saturday, December 19, 2026, 12:29 PM ET",
     "eveningDrawDateTime": "Saturday, December 19, 2026, 6:59 PM ET",
     "middayWinningNumbers": "8 - 5 - 8 - 6 - 4",
-    "eveningWinningNumbers": "8 - 5 - 8 - 6 - 4",
-    "winningNumbers": "Midday: 8 - 5 - 8 - 6 - 4 | Evening: 8 - 5 - 8 - 6 - 4",
+    "eveningWinningNumbers": "2 - 6 - 3 - 4 - 3",
+    "winningNumbers": "Midday: 8 - 5 - 8 - 6 - 4 | Evening: 2 - 6 - 3 - 4 - 3",
     "drawType": "Midday draw: 12:29 PM ET; Evening draw: 6:59 PM ET",
-    "lastUpdated": "December 19, 2026",
+    "lastUpdated": "December 20, 2026",
     "meta": {
       "source": "Multi-source validation",
       "middaySourceNames": [
-        "WSB-TV",
-        "Lottery.net"
+        "WSB-TV"
       ],
       "middaySourceUrls": [
-        "https://www.wsbtv.com/lottery/",
-        "https://www.lottery.net/georgia/five-midday/numbers"
+        "https://www.wsbtv.com/lottery/"
       ],
       "eveningSourceNames": [
-        "Lottery.net"
+        "WSB-TV"
       ],
       "eveningSourceUrls": [
-        "https://www.lottery.net/georgia/five-evening/numbers"
+        "https://www.wsbtv.com/lottery/"
       ],
       "middayDateKey": "2026-12-19",
       "eveningDateKey": "2026-12-19",
@@ -84,31 +82,29 @@ const latestResults = {
       "eveningDrawTime": "6:59 PM ET",
       "middayDrawDateTime": "Saturday, December 19, 2026, 12:29 PM ET",
       "eveningDrawDateTime": "Saturday, December 19, 2026, 6:59 PM ET",
-      "middayConsensusCount": 2,
+      "middayConsensusCount": 1,
       "eveningConsensusCount": 1
     }
   },
   "fantasy5": {
     "gameName": "Fantasy 5 / Georgia Fantasy 5",
     "status": "Latest result reviewed daily",
-    "drawDate": "Friday, December 18, 2026",
-    "drawDateKey": "2026-12-18",
-    "winningNumbers": "02 - 30 - 32 - 40 - 42",
+    "drawDate": "Saturday, December 19, 2026",
+    "drawDateKey": "2026-12-19",
+    "winningNumbers": "12 - 18 - 20 - 22 - 28",
     "drawType": "Night draw",
-    "lastUpdated": "December 19, 2026",
+    "lastUpdated": "December 20, 2026",
     "meta": {
       "source": "WSB-TV",
       "sourceNames": [
-        "WSB-TV",
-        "Lottery.net"
+        "WSB-TV"
       ],
       "sourceUrls": [
-        "https://www.wsbtv.com/lottery/",
-        "https://www.lottery.net/georgia/fantasy-5/numbers"
+        "https://www.wsbtv.com/lottery/"
       ],
-      "drawDateKey": "2026-12-18",
-      "consensusCount": 2,
-      "candidateCount": 2
+      "drawDateKey": "2026-12-19",
+      "consensusCount": 1,
+      "candidateCount": 1
     }
   }
 };
