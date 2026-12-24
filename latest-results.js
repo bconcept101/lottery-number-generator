@@ -2,12 +2,12 @@ const latestResults = {
   "powerball": {
     "gameName": "Powerball",
     "status": "Latest result reviewed daily",
-    "drawDate": "Monday, December 21, 2026",
-    "drawDateKey": "2026-12-21",
-    "winningNumbers": "03 - 06 - 10 - 28 - 52",
+    "drawDate": "Wednesday, December 23, 2026",
+    "drawDateKey": "2026-12-23",
+    "winningNumbers": "31 - 41 - 46 - 55 - 64",
     "extraNumberLabel": "Powerball Number",
-    "extraNumber": "08",
-    "lastUpdated": "December 23, 2026",
+    "extraNumber": "19",
+    "lastUpdated": "December 24, 2026",
     "meta": {
       "source": "WSB-TV",
       "sourceNames": [
@@ -16,7 +16,7 @@ const latestResults = {
       "sourceUrls": [
         "https://www.wsbtv.com/lottery/"
       ],
-      "drawDateKey": "2026-12-21",
+      "drawDateKey": "2026-12-23",
       "consensusCount": 1,
       "candidateCount": 1
     }
@@ -29,7 +29,7 @@ const latestResults = {
     "winningNumbers": "13 - 17 - 20 - 32 - 50",
     "extraNumberLabel": "Mega Ball Number",
     "extraNumber": "20",
-    "lastUpdated": "December 23, 2026",
+    "lastUpdated": "December 24, 2026",
     "meta": {
       "source": "WSB-TV",
       "sourceNames": [
@@ -46,20 +46,20 @@ const latestResults = {
   "pick5": {
     "gameName": "Pick 5 / Georgia Five",
     "status": "Latest result reviewed daily",
-    "drawDate": "Midday: Wednesday, December 23, 2026, 12:29 PM ET; Evening: Tuesday, December 22, 2026, 6:59 PM ET",
+    "drawDate": "Midday: Wednesday, December 23, 2026, 12:29 PM ET; Evening: Wednesday, December 23, 2026, 6:59 PM ET",
     "middayDateKey": "2026-12-23",
-    "eveningDateKey": "2026-12-22",
+    "eveningDateKey": "2026-12-23",
     "middayDrawDate": "Wednesday, December 23, 2026",
-    "eveningDrawDate": "Tuesday, December 22, 2026",
+    "eveningDrawDate": "Wednesday, December 23, 2026",
     "middayDrawTime": "12:29 PM ET",
     "eveningDrawTime": "6:59 PM ET",
     "middayDrawDateTime": "Wednesday, December 23, 2026, 12:29 PM ET",
-    "eveningDrawDateTime": "Tuesday, December 22, 2026, 6:59 PM ET",
+    "eveningDrawDateTime": "Wednesday, December 23, 2026, 6:59 PM ET",
     "middayWinningNumbers": "6 - 8 - 9 - 7 - 0",
-    "eveningWinningNumbers": "2 - 8 - 1 - 4 - 0",
-    "winningNumbers": "Midday: 6 - 8 - 9 - 7 - 0 | Evening: 2 - 8 - 1 - 4 - 0",
+    "eveningWinningNumbers": "9 - 5 - 6 - 6 - 5",
+    "winningNumbers": "Midday: 6 - 8 - 9 - 7 - 0 | Evening: 9 - 5 - 6 - 6 - 5",
     "drawType": "Midday draw: 12:29 PM ET; Evening draw: 6:59 PM ET",
-    "lastUpdated": "December 23, 2026",
+    "lastUpdated": "December 24, 2026",
     "meta": {
       "source": "Multi-source validation",
       "middaySourceNames": [
@@ -75,13 +75,13 @@ const latestResults = {
         "https://www.wsbtv.com/lottery/"
       ],
       "middayDateKey": "2026-12-23",
-      "eveningDateKey": "2026-12-22",
+      "eveningDateKey": "2026-12-23",
       "middayDrawDate": "Wednesday, December 23, 2026",
-      "eveningDrawDate": "Tuesday, December 22, 2026",
+      "eveningDrawDate": "Wednesday, December 23, 2026",
       "middayDrawTime": "12:29 PM ET",
       "eveningDrawTime": "6:59 PM ET",
       "middayDrawDateTime": "Wednesday, December 23, 2026, 12:29 PM ET",
-      "eveningDrawDateTime": "Tuesday, December 22, 2026, 6:59 PM ET",
+      "eveningDrawDateTime": "Wednesday, December 23, 2026, 6:59 PM ET",
       "middayConsensusCount": 1,
       "eveningConsensusCount": 1
     }
@@ -89,11 +89,11 @@ const latestResults = {
   "fantasy5": {
     "gameName": "Fantasy 5 / Georgia Fantasy 5",
     "status": "Latest result reviewed daily",
-    "drawDate": "Tuesday, December 22, 2026",
-    "drawDateKey": "2026-12-22",
-    "winningNumbers": "02 - 14 - 19 - 23 - 42",
+    "drawDate": "Wednesday, December 23, 2026",
+    "drawDateKey": "2026-12-23",
+    "winningNumbers": "14 - 19 - 23 - 24 - 39",
     "drawType": "Night draw",
-    "lastUpdated": "December 23, 2026",
+    "lastUpdated": "December 24, 2026",
     "meta": {
       "source": "WSB-TV",
       "sourceNames": [
@@ -102,7 +102,7 @@ const latestResults = {
       "sourceUrls": [
         "https://www.wsbtv.com/lottery/"
       ],
-      "drawDateKey": "2026-12-22",
+      "drawDateKey": "2026-12-23",
       "consensusCount": 1,
       "candidateCount": 1
     }
