@@ -46,29 +46,27 @@ const latestResults = {
   "pick5": {
     "gameName": "Pick 5 / Georgia Five",
     "status": "Latest result reviewed daily",
-    "drawDate": "Midday: Wednesday, December 23, 2026, 12:29 PM ET; Evening: Wednesday, December 23, 2026, 6:59 PM ET",
-    "middayDateKey": "2026-12-23",
+    "drawDate": "Midday: Thursday, December 24, 2026, 12:29 PM ET; Evening: Wednesday, December 23, 2026, 6:59 PM ET",
+    "middayDateKey": "2026-12-24",
     "eveningDateKey": "2026-12-23",
-    "middayDrawDate": "Wednesday, December 23, 2026",
+    "middayDrawDate": "Thursday, December 24, 2026",
     "eveningDrawDate": "Wednesday, December 23, 2026",
     "middayDrawTime": "12:29 PM ET",
     "eveningDrawTime": "6:59 PM ET",
-    "middayDrawDateTime": "Wednesday, December 23, 2026, 12:29 PM ET",
+    "middayDrawDateTime": "Thursday, December 24, 2026, 12:29 PM ET",
     "eveningDrawDateTime": "Wednesday, December 23, 2026, 6:59 PM ET",
-    "middayWinningNumbers": "6 - 8 - 9 - 7 - 0",
+    "middayWinningNumbers": "4 - 9 - 1 - 5 - 4",
     "eveningWinningNumbers": "9 - 5 - 6 - 6 - 5",
-    "winningNumbers": "Midday: 6 - 8 - 9 - 7 - 0 | Evening: 9 - 5 - 6 - 6 - 5",
+    "winningNumbers": "Midday: 4 - 9 - 1 - 5 - 4 | Evening: 9 - 5 - 6 - 6 - 5",
     "drawType": "Midday draw: 12:29 PM ET; Evening draw: 6:59 PM ET",
     "lastUpdated": "December 24, 2026",
     "meta": {
       "source": "Multi-source validation",
       "middaySourceNames": [
-        "WSB-TV",
-        "Lottery.net"
+        "WSB-TV"
       ],
       "middaySourceUrls": [
-        "https://www.wsbtv.com/lottery/",
-        "https://www.lottery.net/georgia/five-midday/numbers"
+        "https://www.wsbtv.com/lottery/"
       ],
       "eveningSourceNames": [
         "WSB-TV"
@@ -76,15 +74,15 @@ const latestResults = {
       "eveningSourceUrls": [
         "https://www.wsbtv.com/lottery/"
       ],
-      "middayDateKey": "2026-12-23",
+      "middayDateKey": "2026-12-24",
       "eveningDateKey": "2026-12-23",
-      "middayDrawDate": "Wednesday, December 23, 2026",
+      "middayDrawDate": "Thursday, December 24, 2026",
       "eveningDrawDate": "Wednesday, December 23, 2026",
       "middayDrawTime": "12:29 PM ET",
       "eveningDrawTime": "6:59 PM ET",
-      "middayDrawDateTime": "Wednesday, December 23, 2026, 12:29 PM ET",
+      "middayDrawDateTime": "Thursday, December 24, 2026, 12:29 PM ET",
       "eveningDrawDateTime": "Wednesday, December 23, 2026, 6:59 PM ET",
-      "middayConsensusCount": 2,
+      "middayConsensusCount": 1,
       "eveningConsensusCount": 1
     }
   },
@@ -99,16 +97,14 @@ const latestResults = {
     "meta": {
       "source": "WSB-TV",
       "sourceNames": [
-        "WSB-TV",
-        "Lottery.net"
+        "WSB-TV"
       ],
       "sourceUrls": [
-        "https://www.wsbtv.com/lottery/",
-        "https://www.lottery.net/georgia/fantasy-5/numbers"
+        "https://www.wsbtv.com/lottery/"
       ],
       "drawDateKey": "2026-12-23",
-      "consensusCount": 2,
-      "candidateCount": 2
+      "consensusCount": 1,
+      "candidateCount": 1
     }
   }
 };
