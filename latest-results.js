@@ -46,18 +46,18 @@ const latestResults = {
   "pick5": {
     "gameName": "Pick 5 / Georgia Five",
     "status": "Latest result reviewed daily",
-    "drawDate": "Midday: Thursday, December 24, 2026, 12:29 PM ET; Evening: Thursday, December 24, 2026, 6:59 PM ET",
-    "middayDateKey": "2026-12-24",
-    "eveningDateKey": "2026-12-24",
-    "middayDrawDate": "Thursday, December 24, 2026",
-    "eveningDrawDate": "Thursday, December 24, 2026",
+    "drawDate": "Midday: Friday, December 25, 2026, 12:29 PM ET; Evening: Friday, December 25, 2026, 6:59 PM ET",
+    "middayDateKey": "2026-12-25",
+    "eveningDateKey": "2026-12-25",
+    "middayDrawDate": "Friday, December 25, 2026",
+    "eveningDrawDate": "Friday, December 25, 2026",
     "middayDrawTime": "12:29 PM ET",
     "eveningDrawTime": "6:59 PM ET",
-    "middayDrawDateTime": "Thursday, December 24, 2026, 12:29 PM ET",
-    "eveningDrawDateTime": "Thursday, December 24, 2026, 6:59 PM ET",
-    "middayWinningNumbers": "4 - 9 - 1 - 5 - 4",
-    "eveningWinningNumbers": "6 - 4 - 9 - 3 - 0",
-    "winningNumbers": "Midday: 4 - 9 - 1 - 5 - 4 | Evening: 6 - 4 - 9 - 3 - 0",
+    "middayDrawDateTime": "Friday, December 25, 2026, 12:29 PM ET",
+    "eveningDrawDateTime": "Friday, December 25, 2026, 6:59 PM ET",
+    "middayWinningNumbers": "4 - 0 - 8 - 0 - 2",
+    "eveningWinningNumbers": "4 - 0 - 8 - 0 - 2",
+    "winningNumbers": "Midday: 4 - 0 - 8 - 0 - 2 | Evening: 4 - 0 - 8 - 0 - 2",
     "drawType": "Midday draw: 12:29 PM ET; Evening draw: 6:59 PM ET",
     "lastUpdated": "December 25, 2026",
     "meta": {
@@ -71,19 +71,19 @@ const latestResults = {
         "https://www.lottery.net/georgia/five-midday/numbers"
       ],
       "eveningSourceNames": [
-        "WSB-TV"
+        "Lottery.net"
       ],
       "eveningSourceUrls": [
-        "https://www.wsbtv.com/lottery/"
+        "https://www.lottery.net/georgia/five-evening/numbers"
       ],
-      "middayDateKey": "2026-12-24",
-      "eveningDateKey": "2026-12-24",
-      "middayDrawDate": "Thursday, December 24, 2026",
-      "eveningDrawDate": "Thursday, December 24, 2026",
+      "middayDateKey": "2026-12-25",
+      "eveningDateKey": "2026-12-25",
+      "middayDrawDate": "Friday, December 25, 2026",
+      "eveningDrawDate": "Friday, December 25, 2026",
       "middayDrawTime": "12:29 PM ET",
       "eveningDrawTime": "6:59 PM ET",
-      "middayDrawDateTime": "Thursday, December 24, 2026, 12:29 PM ET",
-      "eveningDrawDateTime": "Thursday, December 24, 2026, 6:59 PM ET",
+      "middayDrawDateTime": "Friday, December 25, 2026, 12:29 PM ET",
+      "eveningDrawDateTime": "Friday, December 25, 2026, 6:59 PM ET",
       "middayConsensusCount": 2,
       "eveningConsensusCount": 1
     }
