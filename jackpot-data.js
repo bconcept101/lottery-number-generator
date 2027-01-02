@@ -1,5 +1,5 @@
 window.PILOT_JACKPOTS = {
-  "updatedAt": "January 1, 2027 at 6:34 PM EST",
+  "updatedAt": "January 2, 2027 at 1:06 AM EST",
   "games": {
     "powerball": {
       "amount": "$165 Million",
@@ -8,15 +8,15 @@ window.PILOT_JACKPOTS = {
       "status": "Estimated Jackpot"
     },
     "mega": {
-      "amount": "$110 Million",
-      "cashValue": "$45.3 Million",
-      "nextDrawing": "Friday, January 1, 2027 · 11:00 PM ET",
+      "amount": "$125 Million",
+      "cashValue": "$50.5 Million",
+      "nextDrawing": "Tuesday, January 5, 2027 · 11:00 PM ET",
       "status": "Estimated Jackpot"
     },
     "fantasy5": {
-      "amount": "$150,000",
+      "amount": "$214,000",
       "cashValue": "Cash jackpot",
-      "nextDrawing": "Friday, January 1, 2027 · 11:34 PM ET",
+      "nextDrawing": "Saturday, January 2, 2027 · 11:34 PM ET",
       "status": "Estimated Jackpot"
     },
     "pick5": {
